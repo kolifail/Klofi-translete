@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/ink" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="klofi Translator" android:textColor="@color/cyn" android:textSize="26sp" android:textStyle="bold"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Har app ke upar bubble - screen TEXT se Roman Urdu - Line-Lock" android:textColor="@color/mut" android:textSize="13sp" android:layout_marginBottom="14dp"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="14dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SETUP" android:textColor="@color/amb" android:textSize="11sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/tvStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textColor="@color/mut" android:textSize="13sp" android:layout_marginTop="6dp"/>
+        <Button android:id="@+id/btnOverlay" android:layout_width="match_parent" android:layout_height="48dp" android:text="1) Display over other apps - allow" android:textSize="13sp"/>
+        <Button android:id="@+id/btnAccess" android:layout_width="match_parent" android:layout_height="48dp" android:text="2) Accessibility - klofi ON" android:textSize="13sp"/>
+        <Button android:id="@+id/btnStart" android:layout_width="match_parent" android:layout_height="48dp" android:text="3) Bubble START" android:textSize="13sp"/>
+        <Button android:id="@+id/btnStop" android:layout_width="match_parent" android:layout_height="48dp" android:text="Bubble STOP" android:textSize="13sp"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="14dp" android:layout_marginTop="12dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MANUAL TRANSLATE" android:textColor="@color/cyn" android:textSize="11sp" android:textStyle="bold"/>
+        <EditText android:id="@+id/etInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:minLines="4" android:gravity="top" android:hint="Kisi bhi zubaan ka text paste karo" android:textColorHint="@color/mut" android:textColor="@color/txt" android:background="@drawable/bg_card" android:padding="10dp" android:layout_marginTop="8dp"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+            <Button android:id="@+id/btnClipboard" android:layout_width="0dp" android:layout_height="46dp" android:layout_weight="1" android:text="Paste" android:textSize="12sp"/>
+            <Button android:id="@+id/btnTranslate" android:layout_width="0dp" android:layout_height="46dp" android:layout_weight="2" android:text="Roman Urdu banao" android:textSize="12sp"/>
+        </LinearLayout>
+        <TextView android:id="@+id/tvMeta" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textColor="@color/grn" android:textSize="11sp" android:layout_marginTop="8dp"/>
+        <TextView android:id="@+id/tvOutput" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textColor="@color/txt" android:textSize="16sp" android:lineSpacingExtra="4dp" android:background="@drawable/bg_card" android:padding="10dp" android:layout_marginTop="6dp" android:textIsSelectable="true"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+            <Button android:id="@+id/btnCopy" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:text="Copy" android:textSize="12sp"/>
+            <Button android:id="@+id/btnSpeak" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:text="Sun" android:textSize="12sp"/>
+            <Button android:id="@+id/btnShare" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:text="Share" android:textSize="12sp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/learnBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="14dp" android:layout_marginTop="12dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SIKHA DO (permanent fix)" android:textColor="@color/vio" android:textSize="11sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/tvLearnSrc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Pehle translate karo, phir yahan theek karo." android:textColor="@color/mut" android:textSize="12sp" android:layout_marginTop="6dp"/>
+        <EditText android:id="@+id/etLearn" android:layout_width="match_parent" android:layout_height="wrap_content" android:minLines="3" android:gravity="top" android:textColor="@color/txt" android:background="@drawable/bg_card" android:padding="10dp" android:layout_marginTop="6dp"/>
+        <Button android:id="@+id/btnLearnSave" android:layout_width="match_parent" android:layout_height="46dp" android:text="Sikha do" android:textSize="13sp"/>
+        <TextView android:id="@+id/tvLearnCount" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textColor="@color/mut" android:textSize="11sp"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="14dp" android:layout_marginTop="12dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BUBBLE SETTINGS" android:textColor="@color/mag" android:textSize="11sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/tvSize" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Size" android:textColor="@color/mut" android:textSize="12sp" android:layout_marginTop="6dp"/>
+        <SeekBar android:id="@+id/sbSize" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="50"/>
+        <TextView android:id="@+id/tvAlpha" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Opacity" android:textColor="@color/mut" android:textSize="12sp"/>
+        <SeekBar android:id="@+id/sbAlpha" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="65"/>
+        <CheckBox android:id="@+id/cbSnap" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Kinare se chipko (snap)" android:textColor="@color/txt"/>
+        <CheckBox android:id="@+id/cbAutoCopy" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Jawab khud copy ho jaye" android:textColor="@color/txt"/>
+        <CheckBox android:id="@+id/cbOrig" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Original text bhi dikhao" android:textColor="@color/txt"/>
+        <CheckBox android:id="@+id/cbUrdu" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Urdu script bhi dikhao" android:textColor="@color/txt"/>
+        <CheckBox android:id="@+id/cbCaps" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="CAPS barqarar rakho" android:textColor="@color/txt"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Lehja" android:textColor="@color/mut" android:textSize="12sp" android:layout_marginTop="6dp"/>
+        <Spinner android:id="@+id/spTone" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="14dp" android:layout_marginTop="12dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GLOSSARY (naam fix)" android:textColor="@color/grn" android:textSize="11sp" android:textStyle="bold"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="6dp">
+            <EditText android:id="@+id/etGA" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="Asal (John)" android:textColorHint="@color/mut" android:textColor="@color/txt"/>
+            <EditText android:id="@+id/etGB" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="Wahi (John)" android:textColorHint="@color/mut" android:textColor="@color/txt"/>
+        </LinearLayout>
+        <Button android:id="@+id/btnGlossAdd" android:layout_width="match_parent" android:layout_height="44dp" android:text="+ Add" android:textSize="12sp"/>
+        <LinearLayout android:id="@+id/glossList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="14dp" android:layout_marginTop="12dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="HISTORY" android:textColor="@color/cyn" android:textSize="11sp" android:textStyle="bold"/>
+        <LinearLayout android:id="@+id/histList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="6dp"/>
+        <Button android:id="@+id/btnHistClear" android:layout_width="match_parent" android:layout_height="44dp" android:text="History clear" android:textSize="12sp"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="14dp" android:layout_marginTop="12dp" android:layout_marginBottom="30dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BACKUP" android:textColor="@color/amb" android:textSize="11sp" android:textStyle="bold"/>
+        <Button android:id="@+id/btnBackup" android:layout_width="match_parent" android:layout_height="44dp" android:text="Backup copy (JSON)" android:textSize="12sp"/>
+        <Button android:id="@+id/btnRestore" android:layout_width="match_parent" android:layout_height="44dp" android:text="Clipboard se restore" android:textSize="12sp"/>
+        <Button android:id="@+id/btnCacheClear" android:layout_width="match_parent" android:layout_height="44dp" android:text="Cache clear" android:textSize="12sp"/>
+    </LinearLayout>
+</LinearLayout>
+</ScrollView>
