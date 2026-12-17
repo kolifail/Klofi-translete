@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">klofi Translator</string>
+    <string name="access_desc">klofi Translator screen ka TEXT parhta hai jab tum bubble par tap karte ho. Sirf text translate hota hai, background mein kuch nahi bheja jata. Images nahi parhi jatin.</string>
+
+    <color name="ink">#070912</color>
+    <color name="surf">#0F1424</color>
+    <color name="raise">#161D33</color>
+    <color name="line">#232C4A</color>
+    <color name="txt">#EEF2FF</color>
+    <color name="mut">#93A0C4</color>
+    <color name="cyn">#22E8FF</color>
+    <color name="mag">#FF3D9A</color>
+    <color name="vio">#7C5CFF</color>
+    <color name="grn">#2FE08A</color>
+    <color name="amb">#FFB020</color>
+    <color name="red">#FF4D6D</color>
+
+    <style name="Theme.Klofi" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/cyn</item>
+        <item name="colorPrimaryVariant">@color/vio</item>
+        <item name="colorSecondary">@color/mag</item>
+        <item name="android:statusBarColor">@color/ink</item>
+        <item name="android:navigationBarColor">@color/ink</item>
+        <item name="android:windowBackground">@color/ink</item>
+        <item name="android:textColor">@color/txt</item>
+        <item name="android:textColorPrimary">@color/txt</item>
+        <item name="android:textColorSecondary">@color/mut</item>
+    </style>
+</resources>
